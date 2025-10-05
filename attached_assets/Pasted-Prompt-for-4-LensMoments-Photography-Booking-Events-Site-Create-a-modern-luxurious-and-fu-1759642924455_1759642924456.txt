@@ -1,0 +1,97 @@
+Prompt for #4: “LensMoments – Photography Booking & Events Site”
+
+Create a modern, luxurious, and fully responsive photography booking website called “LensMoments” using HTML, CSS, and JavaScript only.
+The website should have 5 pages:
+
+Home
+
+Portfolio
+
+Events & Packages
+
+Book a Shoot
+
+Contact
+
+🎨 Design & Aesthetic:
+
+Elegant black-and-gold theme with minimalist design
+
+Smooth fade-in & parallax scrolling animations
+
+Image hover effects and smooth transitions
+
+Sticky navbar with blur glass background
+
+Mobile-friendly responsive layout
+
+Use beautiful photography banners and typography (like Playfair Display, Poppins)
+
+Include loading animation when the site opens
+
+🌐 Page Details
+1. Home
+
+Full-screen hero banner with slow zoom-in background image (photographer at work)
+
+Tagline: “Capture Your Story, Frame Your Soul.”
+
+Floating “Book Now” button with glow animation
+
+Scrolling testimonials section with client feedback and profile photos
+
+2. Portfolio
+
+Masonry-style gallery layout
+
+Filter buttons (All / Weddings / Portraits / Nature / Fashion)
+
+Lightbox pop-up to view large image previews
+
+Smooth fade-in animations on scroll
+
+3. Events & Packages
+
+Beautiful grid layout showing event categories like:
+
+Wedding Photography
+
+Pre-Wedding Shoots
+
+Corporate Events
+
+Family Portraits
+
+Each card shows price, duration, and “Book Now” CTA button
+
+Animated hover effects for cards (scale & shadow)
+
+4. Book a Shoot
+
+Stylish booking form with date picker, time selector, and type of shoot
+
+Interactive confirmation modal (JS-based)
+
+Simple form validation with success message animation
+
+Include a calendar-style date availability section
+
+5. Contact
+
+Modern contact form with name, email, message, and phone number
+
+Integrated Google Maps showing studio location
+
+Floating social media icons with soft hover animations
+
+Footer with copyright and newsletter subscription form
+
+✨ Bonus Features
+
+Scroll-triggered animations using IntersectionObserver
+
+Custom cursor effect on hover (like spotlight)
+
+Subtle background music toggle (optional)
+
+Smooth scroll navigation and “back to top” button
